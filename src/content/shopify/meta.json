@@ -1,0 +1,113 @@
+{
+  "brand": {
+    "mark": "SH",
+    "title": "Shopify Liquid",
+    "subtitle": "SETUP · বাংলা"
+  },
+  "menuLabel": "ধাপ তালিকা",
+  "kicker": "SHOPIFY THEME · LOCAL TO PREVIEW",
+  "title": "Shopify Liquid theme,",
+  "highlight": "লোকাল সেটআপ থেকে নিরাপদ preview পর্যন্ত।",
+  "ledes": [
+    "Windows-এ **Shopify CLI**, theme pull, **Cursor**, local preview, GitHub backup এবং unpublished preview theme — ধাপে ধাপে বাংলায়।",
+    "কোড, কমান্ড ও টার্ম ইংরেজিতেই রাখা হয়েছে, যাতে সরাসরি কপি-পেস্ট করে কাজ করা যায়।"
+  ],
+  "noteLabel": "গুরুত্বপূর্ণ —",
+  "note": "Live theme-এ সরাসরি publish করবেন না। আগে Shopify CLI development preview বা unpublished preview theme-এ পরীক্ষা করুন। Publish শুধু explicit approval-এর পর।",
+  "stats": [
+    { "n": "07", "l": "ধাপ" },
+    { "n": "02", "l": "পর্ব" },
+    { "n": "01", "l": "Rules ফাইল" },
+    { "n": "1", "l": "নিরাপদ workflow" }
+  ],
+  "roadmapHeadings": ["রোডম্যাপ", "এই গাইড শেষে আপনি পারবেন"],
+  "roadmap": "Windows + Shopify CLI\n        ↓\nTheme pull (local)\n        ↓\nCursor + theme dev\n        ↓\nGitHub backup\n        ↓\nUnpublished preview theme\n        ↓\nDaily safe workflow\n        ↓\nSHOPIFY_RULES.md",
+  "footer": "Shopify Liquid Setup — Bangla Guide · প্রতিটি ধাপের কার্ড থেকে কনটেন্ট কপি করা যাবে \"Copy\" বাটনে ক্লিক করে।",
+  "weeks": [
+    {
+      "id": "part-1",
+      "label": "পর্ব ১ · লোকাল সেটআপ",
+      "navLabel": "পর্ব ১ · লোকাল সেটআপ",
+      "lessons": [
+        {
+          "id": "day-1",
+          "num": "01",
+          "badge": "Step 01",
+          "title": "Windows setup",
+          "file": "day-1.md",
+          "bonus": false
+        },
+        {
+          "id": "day-2",
+          "num": "02",
+          "badge": "Step 02",
+          "title": "Theme লোকালে নিয়ে আসা",
+          "file": "day-2.md",
+          "bonus": false
+        },
+        {
+          "id": "day-3",
+          "num": "03",
+          "badge": "Step 03",
+          "title": "Cursor দিয়ে কাজ শুরু",
+          "file": "day-3.md",
+          "bonus": false
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "label": "পর্ব ২ · Backup ও নিরাপদ deploy",
+      "navLabel": "পর্ব ২ · Backup ও deploy",
+      "lessons": [
+        {
+          "id": "day-4",
+          "num": "04",
+          "badge": "Step 04",
+          "title": "GitHub backup",
+          "file": "day-4.md",
+          "bonus": false
+        },
+        {
+          "id": "day-5",
+          "num": "05",
+          "badge": "Step 05",
+          "title": "Permanent preview theme",
+          "file": "day-5.md",
+          "bonus": false
+        },
+        {
+          "id": "day-6",
+          "num": "06",
+          "badge": "Step 06",
+          "title": "প্রতিদিনের workflow",
+          "file": "day-6.md",
+          "bonus": false
+        },
+        {
+          "id": "day-7",
+          "num": "07",
+          "badge": "Step 07",
+          "title": "Rules ও package.json টিপস",
+          "file": "day-7.md",
+          "bonus": false
+        }
+      ]
+    },
+    {
+      "id": "part-extra",
+      "label": "অতিরিক্ত",
+      "navLabel": "অতিরিক্ত",
+      "lessons": [
+        {
+          "id": "bonus-0",
+          "num": "＋",
+          "badge": "Rules",
+          "title": "SHOPIFY_RULES.md",
+          "file": "bonus-0.md",
+          "bonus": true
+        }
+      ]
+    }
+  ]
+}

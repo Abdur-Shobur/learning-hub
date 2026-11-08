@@ -1,0 +1,38 @@
+# Step 2 — Theme লোকালে নিয়ে আসা
+
+D drive ব্যবহার করে project ফোল্ডার বানান।
+
+```bash
+D:
+mkdir Shopify-Projects
+cd Shopify-Projects
+
+mkdir my-shop
+cd my-shop
+```
+
+### Shopify account login
+
+```bash
+shopify auth login
+```
+
+### Theme list দেখুন
+
+```bash
+shopify theme list --store your-store.myshopify.com
+```
+
+`your-store.myshopify.com` জায়গায় নিজের store URL বসাবেন।
+
+### Live theme download
+
+```bash
+shopify theme pull --store your-store.myshopify.com --live
+```
+
+এতে live theme-এর ফাইলগুলো লোকাল ফোল্ডারে চলে আসবে।
+
+### Practice
+
+নিজের store-এ `theme list` চালিয়ে theme ID ও নাম নোট করুন।

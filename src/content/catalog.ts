@@ -14,8 +14,8 @@ export type CourseSummary = {
 
 /**
  * Home page list. Set status to "ready" when the course page exists.
- * To add a day to k6, create src/content/k6/lessons/<id>.md and register it in src/content/k6/meta.json.
- * To edit the SEO guide, update src/content/seo/body.html and, if the map changes, src/content/seo/nav.json.
+ * k6 / Shopify day: add src/content/<course>/lessons/<id>.md and register it in meta.json.
+ * SEO guide: update src/content/seo/body.html and, if needed, src/content/seo/nav.json.
  */
 export const courses: CourseSummary[] = [
   {
@@ -40,6 +40,18 @@ export const courses: CourseSummary[] = [
       "Google ও AI Search-এ নিজের সাইট দৃশ্যমান করতে Technical, Content, Local ও AI Search SEO — ৪ সপ্তাহের হাতে-কলমে গাইড।",
     days: 30,
     weeks: 4,
+    status: "ready",
+  },
+  {
+    slug: "shopify",
+    title: "Shopify Liquid Setup",
+    tag: "Ecommerce / Theme",
+    icon: "SH",
+    accent: "#96BF48",
+    description:
+      "Windows-এ Shopify CLI, theme pull, Cursor, local preview, GitHub backup এবং unpublished preview theme — নিরাপদ workflow।",
+    days: 7,
+    weeks: 2,
     status: "ready",
   },
 ];

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { K6CourseView } from "@/components/k6-course";
+import { MarkdownCourseView } from "@/components/markdown-course";
 import { SeoCourseView } from "@/components/seo-course";
 import { courses } from "@/content/catalog";
 import { loadK6 } from "@/content/load-k6";
 import { loadSeo } from "@/content/load-seo";
+import { loadShopify } from "@/content/load-shopify";
 
 export const dynamicParams = false;
 
@@ -25,7 +26,8 @@ export async function generateMetadata({
 
 export default async function LearnPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  if (slug === "k6-load-testing") return <K6CourseView course={loadK6()} />;
+  if (slug === "k6-load-testing") return <MarkdownCourseView course={loadK6()} />;
+  if (slug === "shopify") return <MarkdownCourseView course={loadShopify()} />;
   if (slug === "seo") return <SeoCourseView course={loadSeo()} />;
   notFound();
 }
