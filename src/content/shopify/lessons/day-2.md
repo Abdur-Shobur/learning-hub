@@ -31,6 +31,20 @@ shopify theme list --store your-store.myshopify.com
 shopify theme pull --store your-store.myshopify.com --live
 ```
 
+store name is go
+
+```
+https://dev.shopify.com/dashboard/237149722/stores
+
+> click store
+> login
+> see the url store name is marked in image
+
+https://admin.shopify.com/store/uv1tsu-wa
+```
+
+![Store name in Shopify admin URL](/store-name-find.png)
+
 এতে live theme-এর ফাইলগুলো লোকাল ফোল্ডারে চলে আসবে।
 
 ### Practice

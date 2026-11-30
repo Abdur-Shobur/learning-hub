@@ -5,7 +5,8 @@ type Block =
   | { type: "p"; text: string }
   | { type: "ul"; items: string[] }
   | { type: "ol"; items: string[] }
-  | { type: "code"; lang: string; code: string };
+  | { type: "code"; lang: string; code: string }
+  | { type: "image"; src: string; alt: string };
 
 const inlinePattern = /(\*\*[^*]+?\*\*|`[^`]+`)/g;
 
@@ -51,6 +52,19 @@ export function CodeBlock({ lang, code }: { lang: string; code: string }) {
       </pre>
     </div>
   );
+}
+
+function parseImageLine(line: string): Extract<Block, { type: "image" }> | null {
+  const md = /^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)$/.exec(line);
+  if (md) return { type: "image", alt: md[1], src: md[2] };
+
+  const html = /^<img\s+[^>]*src=["']([^"']+)["'][^>]*\/?>$/i.exec(line);
+  if (html) {
+    const altMatch = /\balt=["']([^"']*)["']/i.exec(line);
+    return { type: "image", src: html[1], alt: altMatch?.[1] ?? "" };
+  }
+
+  return null;
 }
 
 function parseMarkdown(source: string): Block[] {
@@ -112,6 +126,13 @@ function parseMarkdown(source: string): Block[] {
       continue;
     }
 
+    const image = parseImageLine(line.trim());
+    if (image) {
+      blocks.push(image);
+      i += 1;
+      continue;
+    }
+
     const para = [line];
     i += 1;
     while (
@@ -121,7 +142,8 @@ function parseMarkdown(source: string): Block[] {
       !lines[i].startsWith("#") &&
       !lines[i].startsWith("* ") &&
       !lines[i].startsWith("- ") &&
-      !/^\d+\.\s/.test(lines[i])
+      !/^\d+\.\s/.test(lines[i]) &&
+      !parseImageLine(lines[i].trim())
     ) {
       para.push(lines[i]);
       i += 1;
@@ -181,6 +203,17 @@ export function Markdown({ source }: { source: string }) {
         }
         if (block.type === "code") {
           return <CodeBlock key={index} lang={block.lang} code={block.code} />;
+        }
+        if (block.type === "image") {
+          return (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              key={index}
+              src={block.src}
+              alt={block.alt}
+              className="my-4 max-w-full rounded border border-[#1e2531]"
+            />
+          );
         }
         return (
           <p key={index} className="mb-3">
