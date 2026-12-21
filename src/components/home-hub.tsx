@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useMemo, useState } from 'react';
+import { InstallButton } from '@/components/pwa';
 import type { CourseSummary } from '@/content/catalog';
 import { cx } from '@/lib/cx';
 
@@ -21,9 +22,12 @@ export function HomeHub({ courses }: { courses: CourseSummary[] }) {
 	return (
 		<div className="mx-auto max-w-[1080px] px-[18px] sm:px-8">
 			<header className="border-b border-line pt-[68px] pb-11">
-				<div className="mb-5 flex items-center gap-2.5 font-mono text-[12.5px] text-amber">
-					<span className="size-1.5 rounded-full bg-green shadow-[0_0_0_3px_rgba(111,217,167,0.15)]" />
-					ROADMAP HUB
+				<div className="mb-5 flex flex-wrap items-start justify-between gap-3">
+					<div className="flex items-center gap-2.5 pt-1.5 font-mono text-[12.5px] text-amber">
+						<span className="size-1.5 rounded-full bg-green shadow-[0_0_0_3px_rgba(111,217,167,0.15)]" />
+						ROADMAP HUB
+					</div>
+					<InstallButton />
 				</div>
 				<h1 className="mb-[18px] font-display text-[clamp(30px,4.6vw,46px)] font-semibold leading-[1.16] tracking-tight">
 					সব শেখার <em className="text-amber not-italic">রোডম্যাপ</em> এক

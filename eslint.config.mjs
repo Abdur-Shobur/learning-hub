@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Service worker runs in a worker scope (self, caches, clients).
+    "public/sw.js",
   ]),
 ]);
 
