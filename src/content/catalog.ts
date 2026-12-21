@@ -16,6 +16,7 @@ export type CourseSummary = {
  * Home page list. Set status to "ready" when the course page exists.
  * k6 / Shopify day: add src/content/<course>/lessons/<id>.md and register it in meta.json.
  * SEO guide: update src/content/seo/body.html and, if needed, src/content/seo/nav.json.
+ * Bangla roadmap: edit the outline in src/content/bangla/roadmap.txt (# part, ## chapter @ week, - topic).
  */
 export const courses: CourseSummary[] = [
   {
@@ -52,6 +53,18 @@ export const courses: CourseSummary[] = [
       "Windows-এ Shopify CLI, theme pull, Cursor, local preview, GitHub backup এবং unpublished preview theme — নিরাপদ workflow।",
     days: 7,
     weeks: 2,
+    status: "ready",
+  },
+  {
+    slug: "bangla-roadmap",
+    title: "বাংলা ১ম ও ২য় পত্র — সরকারি চাকরির রোডম্যাপ",
+    tag: "Bangla / সরকারি চাকরি",
+    icon: "বাং",
+    accent: "#E8836B",
+    description:
+      "বিসিএস, ব্যাংক, পিএসসি নন-ক্যাডার, প্রাথমিক ও NTRCA — বাংলা ব্যাকরণ, সাহিত্য ও লিখিত অংশের পুরো সিলেবাস চেকলিস্টসহ ৩২ সপ্তাহের রোডম্যাপ।",
+    days: 224,
+    weeks: 32,
     status: "ready",
   },
 ];
