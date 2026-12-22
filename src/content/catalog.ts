@@ -18,6 +18,7 @@ export type CourseSummary = {
  * SEO guide: update src/content/seo/body.html and, if needed, src/content/seo/nav.json.
  * Bangla roadmap: edit the outline in src/content/bangla/roadmap.txt (# part, ## chapter @ week, - topic).
  * English roadmap: same format in src/content/english/roadmap.txt; intro, weekly plan and routine in meta.json.
+ * Math roadmap: same format in src/content/math/roadmap.txt and meta.json.
  */
 export const courses: CourseSummary[] = [
   {
@@ -76,6 +77,18 @@ export const courses: CourseSummary[] = [
     accent: "#7AA2F7",
     description:
       "বিসিএস, ব্যাংক ও অন্যান্য নিয়োগ পরীক্ষার English: Grammar, Vocabulary, Literature ও Written অংশের পুরো সিলেবাস চেকলিস্ট, সপ্তাহভিত্তিক রোডম্যাপ ও দৈনিক ৫ ঘণ্টার রুটিন।",
+    days: 224,
+    weeks: 32,
+    status: "ready",
+  },
+  {
+    slug: "math-roadmap",
+    title: "গণিত (Math) — সরকারি চাকরির রোডম্যাপ",
+    tag: "Math / সরকারি চাকরি",
+    icon: "গণি",
+    accent: "#C792EA",
+    description:
+      "বিসিএস, ব্যাংক ও অন্যান্য নিয়োগ পরীক্ষার গণিত: পাটিগণিত, বীজগণিত, জ্যামিতি, পরিমিতি, ত্রিকোণমিতি, পরিসংখ্যান ও মানসিক দক্ষতার পুরো চেকলিস্ট, সপ্তাহভিত্তিক রোডম্যাপ ও দৈনিক ৫ ঘণ্টার রুটিন।",
     days: 224,
     weeks: 32,
     status: "ready",
