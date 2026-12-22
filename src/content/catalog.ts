@@ -17,6 +17,7 @@ export type CourseSummary = {
  * k6 / Shopify day: add src/content/<course>/lessons/<id>.md and register it in meta.json.
  * SEO guide: update src/content/seo/body.html and, if needed, src/content/seo/nav.json.
  * Bangla roadmap: edit the outline in src/content/bangla/roadmap.txt (# part, ## chapter @ week, - topic).
+ * English roadmap: same format in src/content/english/roadmap.txt; intro, weekly plan and routine in meta.json.
  */
 export const courses: CourseSummary[] = [
   {
@@ -63,6 +64,18 @@ export const courses: CourseSummary[] = [
     accent: "#E8836B",
     description:
       "বিসিএস, ব্যাংক, পিএসসি নন-ক্যাডার, প্রাথমিক ও NTRCA — বাংলা ব্যাকরণ, সাহিত্য ও লিখিত অংশের পুরো সিলেবাস চেকলিস্টসহ ৩২ সপ্তাহের রোডম্যাপ।",
+    days: 224,
+    weeks: 32,
+    status: "ready",
+  },
+  {
+    slug: "english-roadmap",
+    title: "English (Grammar, Vocabulary ও Literature) — সরকারি চাকরির রোডম্যাপ",
+    tag: "English / সরকারি চাকরি",
+    icon: "EN",
+    accent: "#7AA2F7",
+    description:
+      "বিসিএস, ব্যাংক ও অন্যান্য নিয়োগ পরীক্ষার English: Grammar, Vocabulary, Literature ও Written অংশের পুরো সিলেবাস চেকলিস্ট, সপ্তাহভিত্তিক রোডম্যাপ ও দৈনিক ৫ ঘণ্টার রুটিন।",
     days: 224,
     weeks: 32,
     status: "ready",

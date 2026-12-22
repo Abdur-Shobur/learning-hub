@@ -1,0 +1,743 @@
+# পর্ব ০ · শুরুর আগে: পরীক্ষা, সিলেবাস ও বই
+## পরীক্ষার কাঠামো ও বিগত প্রশ্ন @ সপ্তাহ ১ (প্রথম ২–৩ দিন)
+- বিসিএস প্রিলিমিনারি: English Language ও Literature অংশ (প্রচলিত কাঠামোয় ৩৫ নম্বর; সর্বশেষ বিজ্ঞপ্তি মিলিয়ে নিন)
+- বিসিএস লিখিত English (Translation, Comprehension, Grammar, Writing): মানবণ্টন দেখে নেওয়া
+- ব্যাংক নিয়োগ (বাংলাদেশ ব্যাংক ও সমন্বিত সরকারি ব্যাংক): English MCQ ও লিখিত অংশের ধরন
+- পিএসসি নন-ক্যাডার, প্রাথমিক, NTRCA ও অন্যান্য পরীক্ষার English অংশের ধরন
+- ডায়াগনস্টিক টেস্ট: আগের বছরের এক সেট প্রশ্ন সময় ধরে দিয়ে দুর্বল জায়গা লেখা
+- বিগত প্রশ্ন বিশ্লেষণ
+  - বিসিএস প্রিলি English প্রশ্ন (১০ম থেকে সর্বশেষ) টপিক ধরে সাজানো
+  - বিসিএস লিখিত English প্রশ্ন (সাম্প্রতিক অন্তত ১০টি)
+  - ব্যাংক ও অন্যান্য পরীক্ষার English প্রশ্ন
+  - কোন টপিক থেকে বারবার প্রশ্ন আসে তার তালিকা
+## বই সংগ্রহ ও পড়ার পদ্ধতি @ সপ্তাহ ১
+- Grammar: High School English Grammar and Composition (Wren & Martin)
+- Grammar: Advanced Learner's Functional English (Chowdhury & Hossain)
+- রেফারেন্স: Practical English Usage (Michael Swan)
+- Vocabulary: Saifur's Student Vocabulary, Word Smart, Word Power Made Easy
+- Literature: A Short History of English Literature (Ifor Evans) বা যেকোনো একটি সাহিত্যের ইতিহাস বই
+- একটি মানসম্মত প্রিলি সহায়ক বই ও একটি প্রশ্নব্যাংক (একাধিক নয়)
+- রোজ পড়ার জন্য: The Daily Star বা The Business Standard-এর একটি editorial
+- খাতা তৈরি: Grammar নোট, Vocabulary নোটবুক, Literature টাইমলাইন, Error notebook, ফ্ল্যাশকার্ড
+
+# পর্ব ১ · English Grammar (Part A: Language)
+## Parts of Speech: Noun @ সপ্তাহ ১
+- Kinds of noun
+  - Proper, Common, Collective, Material, Abstract
+  - Countable vs Uncountable
+- Number: Regular/irregular plural, compound noun plural (sons-in-law, passers-by), foreign plural (datum→data, criterion→criteria, phenomenon→phenomena, analysis→analyses, alumnus→alumni)
+- Always plural / always singular: Scissors, trousers, thanks, alms vs news, mathematics, physics, innings
+- Collective noun with verb
+  - Team/family/jury: singular vs plural use
+  - cattle, people, police (always plural)
+- Gender
+  - Masculine, feminine, common, neuter
+  - special pairs (bachelor–spinster, drone–bee, hart–roe, testator–testatrix)
+- Case
+  - Nominative, Objective, Possessive
+  - apostrophe rules, double possessive (a friend of mine)
+- Noun as adjective & noun phrase: a ten-mile walk, a five-year-old boy
+## Parts of Speech: Pronoun @ সপ্তাহ ১
+- Personal pronoun & case
+  - I/me, he/him
+  - after than/as (taller than I), let/between (between you and me)
+- Reflexive vs emphatic
+  - myself, ourselves
+  - verbs that take reflexive (absent, avail, pride)
+- Demonstrative, Distributive: this/that/these, each/either/neither + singular verb
+- Indefinite pronoun
+  - one/anyone/everybody/none
+  - one's vs his
+- Relative pronoun
+  - who/whom/whose/which/that
+  - that-only cases (after superlative, all, only, the same)
+- Interrogative pronoun: who/whom/what/which
+- Reciprocal: each other (two) vs one another (more than two)
+- Order of pronouns: 231 rule (you, he and I), sin admission (I, you and he)
+## Parts of Speech: Adjective @ সপ্তাহ ২
+- Kinds: Quality, quantity, number, demonstrative, distributive, interrogative, possessive, proper
+- Degree of comparison: Positive/comparative/superlative, irregular (good–better–best, bad–worse–worst, far–farther/further)
+- Latin comparatives: senior/junior/superior/inferior/prior/prefer + to
+- Double comparative error: more better ✗, most best ✗
+- Confusing adjectives: few/a few/the few, little/a little/the little, elder/older, later/latter, last/latest, nearest/next
+- Some/any, much/many, each/every, less/fewer
+- Order of adjectives: OSASCOMP (opinion, size, age, shape, colour, origin, material, purpose)
+- Adjective vs adverb after linking verb: looks beautiful, feels bad
+- Adjectives used as nouns: the rich, the poor, the old
+## Parts of Speech: Adverb @ সপ্তাহ ২
+- Kinds: Time, place, manner, frequency, degree, affirmation/negation, interrogative, relative
+- Position of adverb
+  - Frequency adverb before main verb, after be
+  - only/even/just placement
+- Very vs much: very + positive, much + comparative/past participle
+- Too/enough, so/such: too…to, enough + to, so…that
+- Confusing pairs: hard/hardly, late/lately, near/nearly, high/highly, most/mostly
+- Comparison of adverbs
+## Parts of Speech: Verb @ সপ্তাহ ৩
+- Transitive vs Intransitive: Cognate object, factitive verbs
+- Linking verbs: be, seem, become, appear, look, feel, taste, grow
+- Auxiliary vs Main verb: be/have/do as both
+- Finite vs Non-finite
+- Regular & irregular verbs
+  - Principal parts, confusing pairs: lie–lay–lain / lie–lied / lay–laid
+  - hang–hung / hanged
+  - rise/raise
+  - sit/set
+  - fall/fell
+- Phrasal & prepositional verbs (grammar side)
+- Stative verbs: Not used in continuous: know, love, believe, belong, seem
+## Articles @ সপ্তাহ ২
+- A vs An: Sound rule: an hour, an MBA, a university, a European, a one-taka note
+- Uses of 'The': Unique objects, superlatives, rivers/seas/ranges, newspapers, holy books, musical instruments, ordinal numbers, 'the + adjective', 'the + comparative… the + comparative'
+- Omission of article: Meals, games, languages, diseases (mostly), go to school/bed/church vs the school
+- Article with proper nouns
+  - the Sundarbans, the Padma, the Himalayas, the Netherlands
+  - Mount Everest (no the)
+- Article in idioms: a few, a great many, in a hurry, at a loss
+## Tense @ সপ্তাহ ৩
+- Present indefinite: Habit, universal truth, timetable future
+- Present continuous: Ongoing, planned future, with always (annoyance)
+- Present perfect
+  - Experience, just/already/yet, since/for
+  - not with past time
+- Present perfect continuous
+- Past indefinite: Definite past time, used to
+- Past continuous: when/while
+- Past perfect
+  - Earlier of two past actions
+  - before/after rules
+- Past perfect continuous
+- Future forms: will/shall, be going to, present continuous for future, about to
+- Future continuous, future perfect, future perfect continuous
+- Sequence of tense
+  - Main clause past → subordinate past
+  - exceptions: universal truth, habit, comparison (than/as)
+- Special structures: It is time/high time + past, would rather + past, as if/as though + were, wish + past, lest…should, no sooner…than, hardly/scarcely…when/before, since + past → present perfect in main clause
+## Subject–Verb Agreement @ সপ্তাহ ৪
+- Two subjects with and: Singular if one idea (bread and butter, slow and steady)
+- Each/every/either/neither/many a + singular
+- With/along with/as well as/together with/besides → verb follows first subject
+- Either…or / Neither…nor / Not only…but also → nearest subject
+- Collective nouns, amounts (Ten miles is…), titles (The Arabian Nights is…)
+- The number of vs A number of
+- One of + plural noun + singular verb; one of those who + plural verb
+- Nouns plural in form but singular in meaning (news, physics)
+- Relative pronoun agreement with antecedent
+- Here/There + verb + subject
+- Percentage/fraction + of + noun
+## Right Form of Verbs @ সপ্তাহ ৪
+- Rules by structure: after modals, let/make/help + bare infinitive, after to, gerund after preposition
+- Verb after since, after, before, till, until
+- Conditional patterns in right form
+- Subjunctive & wish forms
+- Passive in right form
+- Practise all BCS/ব্যাংকের right form প্রশ্ন
+## Voice @ সপ্তাহ ৬
+- Active ↔ Passive in all 12 tenses
+- Modal passive: can/may/must/should be + V3
+- Interrogative passive: Wh- and yes/no questions
+- Imperative passive
+  - Let + object + be + V3
+  - request forms (You are requested to…)
+- Double object verbs: give, tell, teach: two passive forms
+- Verbs with preposition: look after → be looked after
+- Quasi-passive
+  - The rose smells sweet
+  - The book sells well
+- Passive with infinitive/gerund & It is said that… / He is said to…
+- Agent prepositions: known to, surprised at, pleased with, filled with, married to, interested in, satisfied with
+- Voice of complex sentences & causative (have/get something done)
+## Narration (Direct ↔ Indirect) @ সপ্তাহ ৭
+- Reporting verb rules: said to → told/asked/ordered/requested/exclaimed
+- Change of tense: present→past, exceptions (universal truth, historical fact, present reporting verb)
+- Change of pronouns: SON rule (1st→subject, 2nd→object, 3rd→no change)
+- Change of time/place words: now→then, today→that day, tomorrow→the next day, ago→before, here→there, this→that
+- Assertive sentence
+- Interrogative
+  - yes/no → if/whether
+  - wh- question word stays
+- Imperative
+  - told/ordered/requested/advised + to
+  - Let's → proposed/suggested that…should
+- Optative: wished/prayed that…might
+- Exclamatory
+  - exclaimed with joy/sorrow that…
+  - Alas, Hurrah, What a…
+- Mixed & multiple sentences
+- Indirect → Direct reverse conversion
+## Modals @ সপ্তাহ ৭
+- Can/could: ability, permission, possibility
+- May/might: permission, possibility, wish
+- Must/have to/need
+  - obligation, deduction
+  - mustn't vs needn't
+- Shall/should/ought to
+- Will/would: would like, would rather, would you mind + gerund
+- Used to, dare, need as modal & main verb
+- Modal perfect: should have done, must have done, could have done, needn't have done
+## Non-finites @ সপ্তাহ ৮
+- Infinitive: to-infinitive & bare infinitive, split infinitive, infinitive of purpose
+- Verbs + bare infinitive
+  - make, let, see, hear, watch, help, bid
+  - had better, would rather
+- Gerund: as subject/object, after prepositions, possessive + gerund
+- Verbs + gerund: avoid, enjoy, mind, finish, deny, consider, risk, suggest, look forward to, be used to, can't help, object to, with a view to
+- Verbs + infinitive: want, decide, hope, plan, agree, refuse, promise
+- Verbs taking both with meaning change: stop, remember, forget, try, regret
+- Participle
+  - Present, past, perfect participle
+  - participle phrase
+- Dangling / misrelated modifier
+- Absolute construction: The sun having set, we went home
+## Clauses & Phrases @ সপ্তাহ ৯
+- Phrase vs Clause
+- Noun phrase, adjective phrase, adverb phrase, prepositional phrase
+- Noun clause: as subject, object, complement, apposition
+- Adjective (relative) clause: defining vs non-defining, comma rule
+- Adverbial clause: time, place, reason, purpose, result, condition, concession, comparison, manner
+- Clause identification practice
+## Sentence Types & Transformation @ সপ্তাহ ৯
+- Sentence types by meaning: assertive, interrogative, imperative, optative, exclamatory
+- Simple ↔ Complex ↔ Compound
+- Affirmative ↔ Negative: Only→none but, always→never, as soon as→no sooner
+- Degree of comparison transformation: superlative ↔ comparative ↔ positive
+- Interrogative ↔ Assertive (rhetorical questions)
+- Exclamatory ↔ Assertive
+- Removal of too…to, so…that
+- Combining sentences
+## Conditionals, Subjunctive & Special Structures @ সপ্তাহ ১০
+- Zero, First, Second, Third conditional
+- Mixed conditionals
+- Inversion in conditionals: Had I known…, Were I…, Should you…
+- Unless, provided that, in case, but for, otherwise
+- Subjunctive: If I were, I wish, I suggest that he go, It is essential that…
+- Causative: have/get/make/let + object
+- Inversion for emphasis: Never have I seen, Not only did he…, Seldom, Rarely, Little did he know, Only then
+- Cleft sentences: It was … who/that
+- Ellipsis and substitution: so/neither/nor + auxiliary
+## Question Tags @ সপ্তাহ ১১
+- Basic rule: positive → negative tag, auxiliary + pronoun
+- Special tags
+  - I am → aren't I
+  - Let's → shall we
+  - imperative → will you
+- Negative words: never, hardly, seldom, few, little → positive tag
+- There is/This/That/Everybody/Nobody tags
+- Have (possession) / used to tags
+## Prepositions & Conjunctions @ সপ্তাহ ৫–৬
+- Kinds of preposition: simple, compound, phrase, participle prepositions
+- Time & place: at/on/in, by/until, since/for, during/within, between/among, beside/besides
+- Appropriate prepositions (master list): adjective+prep, verb+prep, noun+prep: abide by, abstain from, accused of, agree with/to, angry with/at, aware of, capable of, comply with, conform to, deal in/with, die of/from, differ from, entitled to, independent of, indifferent to, insist on, part with/from, prefer to, preside over, superior to…
+- Preposition at end of sentence
+- Coordinating conjunctions: FANBOYS
+- Correlatives: either…or, neither…nor, both…and, not only…but also, whether…or, no sooner…than, hardly…when, so…that, such…that, as…as, lest…should
+- Subordinating conjunctions: although/though (no but), because/since/as, unless, till/until
+- Conjunction errors
+  - though…yet ✔, though…but ✗
+  - scarcely…when ✔
+## Parallelism, Redundancy & Word Order @ সপ্তাহ ১১
+- Parallel structure: gerund–gerund, infinitive–infinitive, noun–noun
+- Redundancy: return back, repeat again, cousin brother, reason…because, each and every, free gift
+- Word order in questions & indirect questions
+- Order with enough, also, only
+- Misplaced modifiers
+## Punctuation, Capitalization & Spelling @ সপ্তাহ ১১
+- Full stop, comma (rules), semicolon, colon, apostrophe, hyphen, dash, quotation marks, question & exclamation marks
+- Capitalization rules
+- Spelling rules: ie/ei, doubling final consonant, dropping e, y→i
+- Commonly misspelt words: accommodation, embarrass, millennium, occurrence, committee, conscience, separate, necessary, lieutenant, bureaucracy, entrepreneur, questionnaire, rhythm, liaison
+- Correct spelling MCQ practice
+## Sentence Correction & Error Detection @ সপ্তাহ ১২
+- Error spotting method: verb → subject agreement → tense → preposition → article → pronoun → modifier → parallelism
+- Common errors list: one of my friend ✗, discuss about ✗, cope up with ✗, return back ✗, would have been better if…
+- Sentence improvement / best alternative
+- Completing sentences: structure-based completion
+- Fill in the blanks (cloze): context + grammar clue
+- Rearranging sentences/paragraph jumbles (bank exams)
+- Previous years' error-detection questions (BCS, bank, PSC)
+
+# পর্ব ২ · English Vocabulary (Part A: Language)
+## Word Meaning, Synonyms & Antonyms @ সপ্তাহ ১–২৪ (প্রতিদিন)
+- High-frequency exam words list 1 (1–500)
+- High-frequency exam words list 2 (501–1000)
+- High-frequency exam words list 3 (1001–1500)
+- GRE/advanced words for BCS level (1500–2500)
+- Synonym in context (closest meaning)
+- Antonyms incl. prefix antonyms (un-, in-, im-, dis-, mis-, non-)
+- Previous years' synonym/antonym questions (all BCS)
+## Word Formation & Roots @ সপ্তাহ ২, ১৫
+- Prefixes: ante-, anti-, bene-, circum-, contra-, mal-, omni-, pre-, post-, sub-, super-, trans-
+- Suffixes: -able/-ible, -ance/-ence, -ment, -ness, -ous, -ize, -ify
+- Greek & Latin roots: bio, chron, dict, graph, logy, path, phil, phon, port, scrib, spect, vid
+- Parts of speech change: noun/verb/adjective/adverb forms (decide–decision–decisive–decisively)
+- Words with multiple parts of speech
+## One-word Substitution @ সপ্তাহ ৩–৪
+- People: atheist, theist, agnostic, philanthropist, misanthrope, misogynist, polyglot, connoisseur, novice, veteran, optimist, pessimist
+- Professions/studies: ornithology, entomology, seismology, numismatics, philately, cartography, anthropology, etymology
+- -cide words: homicide, suicide, fratricide, patricide, regicide, genocide, infanticide
+- Government & rule: autocracy, democracy, plutocracy, theocracy, oligarchy, bureaucracy, anarchy
+- Phobias & manias
+- Places: aviary, apiary, archives, granary, mint, orphanage, observatory, arsenal
+- Misc: posthumous, ambidextrous, eligible, illegible, infallible, inaudible, epidemic/pandemic/endemic
+- Previous years' one-word questions
+## Idioms & Phrases @ সপ্তাহ ৭–৯
+- Idioms list A–E: a bolt from the blue, at sixes and sevens, bell the cat, burn the midnight oil, crocodile tears…
+- Idioms list F–M: flesh and blood, French leave, hand in glove, Herculean task, in a nutshell, kith and kin…
+- Idioms list N–Z: null and void, on the carpet, red-letter day, Sword of Damocles, white elephant, Achilles' heel…
+- Idioms from mythology & history: Pandora's box, Trojan horse, Midas touch, Hobson's choice, Waterloo, Utopia
+- Idioms in sentences (meaning in context)
+- Proverbs: meaning + Bangla equivalent
+- Previous years' idioms questions
+## Phrasal & Group Verbs @ সপ্তাহ ৫–৬, ১৯
+- Bring: about, up, out, forth, down
+- Call: off, on, for, in, at
+- Come: across, by, off, round, upon
+- Give: in, up, out, away, off
+- Go: through, off, over, with
+- Look: after, into, for, down upon, up to, forward to, over
+- Put: off, up with, out, on, across
+- Run: out of, over, into, down
+- Set: in, off, up, about, aside
+- Take: after, up, over, off, to, in
+- Turn: down, up, out, over, against
+- Break, carry, make, keep, get, hold, stand group verbs
+## Confusing & Special Words @ সপ্তাহ ১০–১২
+- Homophones: principal/principle, stationary/stationery, complement/compliment, council/counsel, affect/effect, lose/loose, eminent/imminent, canvas/canvass
+- Paronyms & commonly confused: accept/except, advice/advise, beside/besides, continual/continuous, economic/economical, historic/historical, imaginary/imaginative, industrial/industrious
+- Foreign words & phrases: ad hoc, bona fide, de facto, de jure, ex officio, in toto, per capita, status quo, vice versa, alma mater, carte blanche, coup d'état, fait accompli, raison d'être, sine qua non, persona non grata, magnum opus
+- Abbreviations & full forms used in English tests
+- Collocations: make/do, take/have, strong tea, heavy rain, commit a crime
+- Analogy: relationship types: synonym, antonym, part–whole, worker–tool, cause–effect, young ones (cow–calf), sounds (lion–roar), homes (bee–hive)
+- Odd one out / word classification
+- Group terms: a pride of lions, a swarm of bees, a school of fish, a flock of sheep
+## Reading-based Vocabulary @ প্রতিদিন
+- Vocabulary in context from newspaper editorials
+- Tone/attitude words: sarcastic, ironic, cynical, ambivalent, laudatory, didactic
+- Topic words: economy, environment, technology, governance, health
+- Personal word notebook: শব্দ, অর্থ, বাক্য, synonym, antonym
+
+# পর্ব ৩ · English Literature (Part B)
+## Literary Periods & Timeline @ সপ্তাহ ১২
+- Old English / Anglo-Saxon: 450–1066
+- Middle English / Age of Chaucer: 1066–1500
+- Renaissance: 1500–1660: Elizabethan 1558–1603, Jacobean 1603–1625, Caroline 1625–1649, Commonwealth/Puritan 1649–1660
+- Restoration: 1660–1700 (Age of Dryden)
+- Neoclassical/Augustan: 1700–1745 (Age of Pope)
+- Age of Johnson / Transition / Age of Sensibility: 1745–1798
+- Romantic: 1798 (Lyrical Ballads)–1832
+- Victorian: 1832/1837–1901
+- Edwardian & Georgian: 1901–1914, 1910–1936
+- Modern: 1914–1945
+- Postmodern & Contemporary: 1945–present
+- Key historical markers: Norman Conquest 1066, Caxton's press 1476, King James Bible 1611, closing of theatres 1642, Restoration 1660, Johnson's Dictionary 1755, Reform Bill 1832
+## Old English Period @ সপ্তাহ ১২
+- Beowulf
+  - oldest English epic
+  - Beowulf, Grendel, Grendel's mother, dragon
+  - Hrothgar, Heorot
+- Caedmon
+  - first known English poet
+  - Caedmon's Hymn
+- Cynewulf: Christ, Elene, Juliana
+- Bede
+  - Ecclesiastical History of the English People (in Latin)
+  - father of English history
+- King Alfred
+  - father of English prose
+  - Anglo-Saxon Chronicle
+- Elegiac poems
+  - The Seafarer, The Wanderer, The Wife's Lament
+  - heroic poems: The Battle of Maldon
+## Middle English: Age of Chaucer @ সপ্তাহ ১২
+- Geoffrey Chaucer
+  - father of English poetry/literature
+  - The Canterbury Tales (General Prologue, pilgrims to Becket's shrine, the Wife of Bath, Knight's Tale), Troilus and Criseyde, The Book of the Duchess, The Parliament of Fowls, The House of Fame
+  - rhyme royal
+- John Gower
+  - Confessio Amantis
+  - 'moral Gower'
+- William Langland: Piers Plowman (allegory)
+- John Wycliffe
+  - first English Bible translation
+  - Morning Star of the Reformation
+- Sir Gawain and the Green Knight
+  - Pearl Poet
+  - Arthurian romance
+- Sir Thomas Malory: Le Morte d'Arthur (printed by Caxton 1485)
+- William Caxton: first printing press in England 1476
+- Medieval drama: Mystery, Miracle and Morality plays (Everyman), Interludes
+- Ballads & Scottish Chaucerians
+## Renaissance: Poets & Prose @ সপ্তাহ ১৩
+- Thomas More: Utopia (1516, in Latin)
+- Wyatt & Surrey
+  - brought sonnet to English
+  - Surrey first blank verse
+- Edmund Spenser
+  - The Faerie Queene (Red Cross Knight, Una), The Shepheardes Calender, Amoretti, Epithalamion, Prothalamion
+  - poet's poet
+  - Spenserian stanza
+- Sir Philip Sidney: Arcadia, Astrophel and Stella, An Apology for Poetry / The Defence of Poesy
+- Francis Bacon
+  - Essays (Of Studies, Of Truth, Of Love, Of Revenge)
+  - father of English essay
+  - The Advancement of Learning, Novum Organum, New Atlantis
+- John Lyly: Euphues (euphuism)
+- Elizabethan sonnet sequences & Petrarchan influence
+## University Wits & Elizabethan Drama @ সপ্তাহ ১৩
+- University Wits: Marlowe, Kyd, Greene, Peele, Lyly, Nashe, Lodge
+- Christopher Marlowe
+  - Doctor Faustus, Tamburlaine the Great, The Jew of Malta, Edward II
+  - 'Marlowe's mighty line'
+  - Hero and Leander
+- Thomas Kyd
+  - The Spanish Tragedy
+  - revenge tragedy
+- Ben Jonson
+  - Every Man in His Humour, Volpone, The Alchemist, Bartholomew Fair
+  - comedy of humours
+  - 'To Celia'
+- Elizabethan theatre: Globe, Senecan tragedy, five-act structure
+## William Shakespeare (in depth) @ সপ্তাহ ১৪
+- Life
+  - 1564–1616, Stratford-upon-Avon
+  - Bard of Avon
+  - Globe
+  - First Folio 1623
+  - 37/38 plays, 154 sonnets
+- Great tragedies: Hamlet, Othello, King Lear, Macbeth
+- Other tragedies: Romeo and Juliet, Julius Caesar, Antony and Cleopatra, Coriolanus, Titus Andronicus, Timon of Athens
+- Comedies: The Merchant of Venice, As You Like It, Twelfth Night, A Midsummer Night's Dream, Much Ado About Nothing, The Taming of the Shrew, The Comedy of Errors, Two Gentlemen of Verona, Love's Labour's Lost, The Merry Wives of Windsor
+- Problem plays / dark comedies: Measure for Measure, All's Well That Ends Well, Troilus and Cressida
+- History plays: Richard II, Richard III, Henry IV (1 & 2), Henry V, Henry VI (1–3), King John, Henry VIII
+- Romances / last plays: The Tempest, The Winter's Tale, Cymbeline, Pericles
+- Poems: 154 Sonnets (Fair Youth, Dark Lady, Rival Poet), Venus and Adonis, The Rape of Lucrece
+- Characters
+  - Shylock, Portia, Antonio, Bassanio
+  - Hamlet, Ophelia, Polonius, Claudius, Horatio
+  - Iago, Desdemona
+  - Lear, Cordelia, Goneril
+  - Lady Macbeth
+  - Prospero, Miranda, Ariel, Caliban
+  - Puck, Oberon
+  - Rosalind, Viola, Malvolio
+  - Falstaff
+  - Brutus
+- Famous lines: 'To be, or not to be', 'Frailty, thy name is woman', 'All the world's a stage', 'The quality of mercy is not strained', 'Et tu, Brute?', 'What's in a name?', 'Brevity is the soul of wit'
+- Shakespearean sonnet form
+  - 3 quatrains + couplet, abab cdcd efef gg
+  - tragic hero & tragic flaw
+## Jacobean, Metaphysical & Cavalier @ সপ্তাহ ১৫
+- John Donne
+  - leader of Metaphysical poets
+  - The Canonization, The Flea, The Sunne Rising, A Valediction: Forbidding Mourning (compass conceit), Holy Sonnets ('Death, be not proud')
+  - Devotions ('No man is an island', 'for whom the bell tolls')
+- Other Metaphysicals
+  - George Herbert (The Temple), Andrew Marvell (To His Coy Mistress), Henry Vaughan, Richard Crashaw, Abraham Cowley
+  - term coined by Dr Johnson
+- Cavalier poets: Robert Herrick ('Gather ye rosebuds'), Richard Lovelace (To Althea, from Prison: 'Stone walls do not a prison make'), Suckling, Carew
+- Jacobean drama: John Webster (The Duchess of Malfi, The White Devil), Beaumont & Fletcher, Middleton
+- Prose: King James Bible 1611, Robert Burton (The Anatomy of Melancholy), Thomas Browne (Religio Medici), Thomas Hobbes (Leviathan)
+## Puritan Age: Milton & Bunyan @ সপ্তাহ ১৫
+- John Milton
+  - Paradise Lost (1667, 12 books, blank verse
+  - Satan, Adam, Eve
+  - 'justify the ways of God to men'), Paradise Regained, Samson Agonistes, Lycidas (pastoral elegy on Edward King), L'Allegro, Il Penseroso, Comus, On His Blindness ('They also serve who only stand and wait'), Areopagitica (freedom of press)
+- John Bunyan
+  - The Pilgrim's Progress (Christian
+  - allegory), Grace Abounding
+- Izaak Walton: The Compleat Angler
+## Restoration Period @ সপ্তাহ ১৫
+- John Dryden
+  - first official Poet Laureate (1668)
+  - Absalom and Achitophel, Mac Flecknoe, All for Love, An Essay of Dramatic Poesy
+  - father of English criticism
+  - heroic couplet
+- Comedy of manners: William Congreve (The Way of the World, Love for Love), William Wycherley (The Country Wife), George Etherege
+- Samuel Butler: Hudibras
+- Samuel Pepys: Diary
+- John Locke: An Essay Concerning Human Understanding
+- Aphra Behn
+  - Oroonoko
+  - first professional woman writer
+## Augustan / Neoclassical Age @ সপ্তাহ ১৬
+- Alexander Pope
+  - The Rape of the Lock (mock-epic), An Essay on Criticism ('To err is human, to forgive divine', 'A little learning is a dang'rous thing'), An Essay on Man, The Dunciad
+  - translated Homer
+- Jonathan Swift
+  - Gulliver's Travels (Lilliput, Brobdingnag, Laputa, Houyhnhnms/Yahoos), A Tale of a Tub, The Battle of the Books, A Modest Proposal
+  - satire
+- Addison & Steele
+  - The Tatler, The Spectator
+  - Sir Roger de Coverley
+  - periodical essay
+- Daniel Defoe: Robinson Crusoe (1719, often called first English novel), Moll Flanders, A Journal of the Plague Year
+- Samuel Richardson: Pamela, Clarissa (epistolary novel)
+- Henry Fielding
+  - Tom Jones, Joseph Andrews
+  - father of the English novel
+- Laurence Sterne: Tristram Shandy, A Sentimental Journey
+- Tobias Smollett: Roderick Random, Humphry Clinker (picaresque)
+## Age of Johnson & Pre-Romantics @ সপ্তাহ ১৬
+- Samuel Johnson
+  - A Dictionary of the English Language (1755), Lives of the Poets, Rasselas, The Vanity of Human Wishes
+  - 'Great Cham of literature'
+- James Boswell: The Life of Samuel Johnson (great biography)
+- Oliver Goldsmith: The Vicar of Wakefield, She Stoops to Conquer, The Deserted Village, The Citizen of the World
+- R. B. Sheridan: The Rivals (Mrs Malaprop → malapropism), The School for Scandal
+- Edward Gibbon
+  - The History of the Decline and Fall of the Roman Empire
+  - Edmund Burke (Reflections on the Revolution in France)
+- Thomas Gray
+  - Elegy Written in a Country Churchyard
+  - Graveyard school
+- Pre-Romantic poets: William Blake (Songs of Innocence and of Experience: The Lamb, The Tyger), Robert Burns (A Red, Red Rose, Auld Lang Syne), William Cowper (The Task), William Collins, James Thomson (The Seasons)
+- Gothic novel begins: Horace Walpole (The Castle of Otranto), Ann Radcliffe
+## Romantic Period: Poets @ সপ্তাহ ১৭
+- William Wordsworth
+  - Lyrical Ballads 1798 with Coleridge
+  - Preface 1800 ('spontaneous overflow of powerful feelings… emotion recollected in tranquillity')
+  - The Prelude, Tintern Abbey, I Wandered Lonely as a Cloud, The Solitary Reaper, Lucy poems, Ode: Intimations of Immortality, 'The Child is father of the Man', Michael
+  - poet of nature
+  - Lake poet
+  - Poet Laureate 1843
+- S. T. Coleridge
+  - The Rime of the Ancient Mariner (albatross), Kubla Khan, Christabel, Biographia Literaria
+  - 'willing suspension of disbelief'
+  - fancy vs imagination
+- Lord Byron
+  - Don Juan, Childe Harold's Pilgrimage, She Walks in Beauty
+  - Byronic hero
+  - died in Greece
+- P. B. Shelley: Ode to the West Wind ('If Winter comes, can Spring be far behind?'), To a Skylark, Ozymandias, Prometheus Unbound, Adonais (elegy on Keats), A Defence of Poetry ('poets are the unacknowledged legislators of the world')
+- John Keats
+  - Ode to a Nightingale, Ode on a Grecian Urn ('Beauty is truth, truth beauty'), To Autumn, Ode on Melancholy, Endymion ('A thing of beauty is a joy for ever'), Hyperion, La Belle Dame sans Merci, The Eve of St Agnes
+  - negative capability
+  - died at 25 in Rome
+- Robert Southey: Lake poet, Poet Laureate 1813
+- Second-generation vs first-generation Romantics
+## Romantic Period: Prose & Novel @ সপ্তাহ ১৮
+- Jane Austen: Pride and Prejudice (Elizabeth Bennet, Mr Darcy), Sense and Sensibility, Emma, Mansfield Park, Persuasion, Northanger Abbey
+- Sir Walter Scott
+  - Waverley, Ivanhoe, Rob Roy
+  - father of the historical novel
+- Charles Lamb: Essays of Elia, Tales from Shakespeare (with Mary Lamb)
+- William Hazlitt: Table-Talk, The Spirit of the Age
+- Thomas De Quincey: Confessions of an English Opium-Eater
+- Mary Shelley: Frankenstein (1818)
+## Victorian Period: Poetry @ সপ্তাহ ১৮
+- Alfred Lord Tennyson
+  - In Memoriam (for Arthur Hallam), Ulysses ('To strive, to seek, to find, and not to yield'), The Lotos-Eaters, Idylls of the King, The Charge of the Light Brigade, Break, Break, Break, Crossing the Bar
+  - Poet Laureate 1850
+- Robert Browning
+  - dramatic monologue: My Last Duchess, Porphyria's Lover, Andrea del Sarto, Rabbi Ben Ezra
+  - The Ring and the Book
+  - The Pied Piper of Hamelin
+- Elizabeth Barrett Browning: Sonnets from the Portuguese ('How do I love thee?'), Aurora Leigh
+- Matthew Arnold
+  - Dover Beach, The Scholar-Gipsy, Sohrab and Rustum
+  - Culture and Anarchy ('sweetness and light')
+  - touchstone method
+- Pre-Raphaelites: D. G. Rossetti, Christina Rossetti (Goblin Market), William Morris, Swinburne
+- G. M. Hopkins
+  - sprung rhythm, inscape
+  - The Windhover, Pied Beauty
+- Edward FitzGerald: Rubáiyát of Omar Khayyám (translation)
+## Victorian Period: Novel & Prose @ সপ্তাহ ১৯
+- Charles Dickens: The Pickwick Papers, Oliver Twist, David Copperfield (autobiographical), Great Expectations (Pip, Miss Havisham), A Tale of Two Cities ('It was the best of times…'), Hard Times, Bleak House, A Christmas Carol (Scrooge)
+- W. M. Thackeray: Vanity Fair (Becky Sharp), Henry Esmond
+- The Brontës
+  - Charlotte: Jane Eyre (pen name Currer Bell)
+  - Emily: Wuthering Heights (Heathcliff, Catherine
+  - Ellis Bell)
+  - Anne: Agnes Grey (Acton Bell)
+- George Eliot (Mary Ann Evans): Middlemarch, The Mill on the Floss, Silas Marner, Adam Bede
+- Thomas Hardy
+  - Tess of the d'Urbervilles, Far from the Madding Crowd, The Mayor of Casterbridge, Jude the Obscure, The Return of the Native
+  - Wessex
+  - also poet
+- Others: Elizabeth Gaskell (Mary Barton), Wilkie Collins (The Moonstone), Lewis Carroll (Alice's Adventures in Wonderland), R. L. Stevenson (Treasure Island, Strange Case of Dr Jekyll and Mr Hyde), Bram Stoker (Dracula), Arthur Conan Doyle (Sherlock Holmes)
+- Oscar Wilde
+  - The Picture of Dorian Gray, The Importance of Being Earnest, The Happy Prince
+  - aestheticism ('art for art's sake')
+- Rudyard Kipling
+  - The Jungle Book, Kim, If—
+  - Nobel 1907
+- Victorian prose
+  - Thomas Carlyle (Sartor Resartus, On Heroes), John Ruskin (Unto This Last, Modern Painters
+  - 'pathetic fallacy'), J. S. Mill (On Liberty), Cardinal Newman, Charles Darwin (On the Origin of Species, 1859)
+## Modern Period: Poetry @ সপ্তাহ ২০
+- W. B. Yeats
+  - Nobel 1923
+  - The Second Coming ('Things fall apart
+  - the centre cannot hold'), Sailing to Byzantium, The Lake Isle of Innisfree, Easter 1916, Leda and the Swan, Among School Children
+  - Irish Literary Revival
+- T. S. Eliot
+  - The Love Song of J. Alfred Prufrock, The Waste Land (1922
+  - 'April is the cruellest month'), The Hollow Men, Four Quartets, Murder in the Cathedral
+  - 'Tradition and the Individual Talent', objective correlative
+  - Nobel 1948
+- War poets: Wilfred Owen (Dulce et Decorum Est, Strange Meeting, Anthem for Doomed Youth), Rupert Brooke (The Soldier), Siegfried Sassoon
+- Imagism: Ezra Pound (In a Station of the Metro, Cantos), T. E. Hulme
+- W. H. Auden: Musée des Beaux Arts, The Unknown Citizen, September 1, 1939
+- Later poets: Dylan Thomas (Do not go gentle into that good night), Philip Larkin, Ted Hughes, Seamus Heaney (Nobel 1995)
+## Modern Period: Novel & Drama @ সপ্তাহ ২০–২১
+- Joseph Conrad: Heart of Darkness (Marlow, Kurtz: 'The horror!'), Lord Jim, Nostromo
+- James Joyce
+  - Dubliners, A Portrait of the Artist as a Young Man, Ulysses (1922
+  - Leopold Bloom), Finnegans Wake
+  - stream of consciousness
+- Virginia Woolf: Mrs Dalloway, To the Lighthouse, Orlando, A Room of One's Own
+- D. H. Lawrence: Sons and Lovers, The Rainbow, Women in Love, Lady Chatterley's Lover
+- E. M. Forster: A Passage to India (Aziz, Mrs Moore, Marabar Caves), Howards End, A Room with a View
+- George Orwell (Eric Arthur Blair)
+  - Animal Farm, Nineteen Eighty-Four (Big Brother)
+  - Shooting an Elephant
+- Others
+  - Aldous Huxley (Brave New World), H. G. Wells (The Time Machine, The Invisible Man), Somerset Maugham (Of Human Bondage), Graham Greene (The Power and the Glory), William Golding (Lord of the Flies
+  - Nobel 1983), J. R. R. Tolkien, Doris Lessing (Nobel 2007)
+- G. B. Shaw
+  - Pygmalion, Arms and the Man, Man and Superman, Saint Joan, Candida
+  - Nobel 1925
+  - drama of ideas
+- Irish drama: J. M. Synge (Riders to the Sea, The Playboy of the Western World), Sean O'Casey
+- Theatre of the Absurd
+  - Samuel Beckett (Waiting for Godot
+  - Nobel 1969), Harold Pinter (The Birthday Party, The Caretaker
+  - Nobel 2005)
+- Angry Young Men: John Osborne (Look Back in Anger)
+## American Literature @ সপ্তাহ ২১
+- Early & Romantic
+  - Washington Irving (Rip Van Winkle), James Fenimore Cooper (The Last of the Mohicans), Edgar Allan Poe (The Raven
+  - father of the detective story), Nathaniel Hawthorne (The Scarlet Letter), Herman Melville (Moby-Dick
+  - Captain Ahab)
+- Transcendentalists: R. W. Emerson (Nature, Self-Reliance), H. D. Thoreau (Walden, Civil Disobedience)
+- Poets: Walt Whitman (Leaves of Grass, O Captain! My Captain!), Emily Dickinson, Robert Frost (The Road Not Taken, Stopping by Woods on a Snowy Evening: 'miles to go before I sleep'), Langston Hughes, Sylvia Plath, Maya Angelou
+- Realism
+  - Mark Twain (Samuel Clemens): The Adventures of Tom Sawyer, Adventures of Huckleberry Finn
+  - Henry James (The Portrait of a Lady)
+  - H. B. Stowe (Uncle Tom's Cabin)
+- 20th-century novel
+  - F. Scott Fitzgerald (The Great Gatsby), Ernest Hemingway (The Old Man and the Sea, A Farewell to Arms, For Whom the Bell Tolls
+  - Nobel 1954), William Faulkner (The Sound and the Fury
+  - Nobel 1949), John Steinbeck (The Grapes of Wrath, Of Mice and Men
+  - Nobel 1962), Harper Lee (To Kill a Mockingbird), J. D. Salinger (The Catcher in the Rye), Toni Morrison (Beloved
+  - Nobel 1993)
+- Drama: Eugene O'Neill (Nobel 1936), Arthur Miller (Death of a Salesman, The Crucible), Tennessee Williams (A Streetcar Named Desire)
+- Recent American Nobel laureates: Bob Dylan 2016, Louise Glück 2020
+## Classical & European Literature @ সপ্তাহ ২২
+- Greek epic: Homer: Iliad (Achilles, Hector, Trojan War), Odyssey (Odysseus)
+- Greek drama: Aeschylus (Oresteia), Sophocles (Oedipus Rex, Antigone), Euripides (Medea), Aristophanes (comedy)
+- Greek thought: Plato (Republic), Aristotle (Poetics: tragedy, catharsis, hamartia, three unities)
+- Roman: Virgil (Aeneid), Ovid (Metamorphoses), Horace
+- Italian
+  - Dante (The Divine Comedy: Inferno, Purgatorio, Paradiso
+  - Beatrice), Petrarch (sonnet), Boccaccio (The Decameron), Machiavelli (The Prince)
+- Spanish & French: Cervantes (Don Quixote), Molière, Victor Hugo (Les Misérables, The Hunchback of Notre-Dame), Flaubert (Madame Bovary), Rousseau, Voltaire (Candide), Albert Camus (The Stranger, The Plague), Sartre (existentialism)
+- Russian: Tolstoy (War and Peace, Anna Karenina), Dostoevsky (Crime and Punishment, The Brothers Karamazov), Chekhov, Pushkin, Gogol, Maxim Gorky (Mother), Boris Pasternak (Doctor Zhivago)
+- German & Scandinavian
+  - Goethe (Faust), Kafka (The Metamorphosis, The Trial), Henrik Ibsen (A Doll's House
+  - father of modern drama)
+- Latin American
+  - Gabriel García Márquez (One Hundred Years of Solitude
+  - magic realism), Pablo Neruda
+## South Asian, Postcolonial & Nobel @ সপ্তাহ ২২
+- Rabindranath Tagore
+  - Gitanjali: Song Offerings (1912)
+  - Nobel 1913, first Asian laureate
+- Indian English writers
+  - Michael Madhusudan Dutt (The Captive Ladie), Toru Dutt, Sarojini Naidu (Nightingale of India), Mulk Raj Anand (Untouchable), R. K. Narayan (Malgudi
+  - The Guide), Raja Rao (Kanthapura), Nissim Ezekiel
+- Booker-era writers
+  - Salman Rushdie (Midnight's Children
+  - Booker of Bookers), Arundhati Roy (The God of Small Things, Booker 1997), Kiran Desai (The Inheritance of Loss), Aravind Adiga (The White Tiger), Amitav Ghosh, Jhumpa Lahiri, V. S. Naipaul (A House for Mr Biswas
+  - Nobel 2001)
+- Bangladeshi writing in English: Tahmima Anam (A Golden Age), Kaiser Haq, Syed Manzoorul Islam, Monica Ali (Brick Lane)
+- African & Caribbean: Chinua Achebe (Things Fall Apart), Wole Soyinka (Nobel 1986), Ngũgĩ wa Thiong'o, Derek Walcott (Nobel 1992), Abdulrazak Gurnah (Nobel 2021)
+- Nobel Literature list
+  - 1901 Sully Prudhomme first
+  - English-language winners: Kipling, Yeats, Shaw, Eliot, Churchill (1953), Hemingway, Golding, Gordimer, Ishiguro (2017)
+  - recent: 2022 Annie Ernaux, 2023 Jon Fosse, 2024 Han Kang, 2025 László Krasznahorkai
+  - সর্বশেষ বছর নিজে যোগ করুন
+- Booker Prize basics
+  - started 1969
+  - recent winners নিজে আপডেট
+## Literary Terms & Devices @ সপ্তাহ ২৩
+- Poetry genres: epic, mock-epic, lyric, ode (Pindaric, Horatian), elegy, pastoral elegy, sonnet (Petrarchan, Shakespearean, Spenserian, Miltonic), ballad, idyll, dramatic monologue, epigram, limerick, haiku, villanelle
+- Prose & fiction genres: novel, novella, short story, essay, biography, autobiography, allegory, fable, parable, satire, picaresque, epistolary, Gothic, Bildungsroman, historical novel, science fiction, stream of consciousness
+- Drama types: tragedy, comedy, tragicomedy, farce, melodrama, masque, interlude, miracle/morality play, comedy of humours, comedy of manners, problem play, closet drama, one-act play, Theatre of the Absurd
+- Drama terms: soliloquy, aside, chorus, prologue/epilogue, hamartia, hubris, catharsis, peripeteia, anagnorisis, deus ex machina, three unities, comic relief, dramatic irony
+- Figures of speech: simile, metaphor, personification, apostrophe, hyperbole, oxymoron, paradox, irony, alliteration, assonance, consonance, onomatopoeia, metonymy, synecdoche, euphemism, litotes, antithesis, climax, anticlimax/bathos, pun, transferred epithet, zeugma, allusion, conceit
+- Metre & verse forms
+  - iamb, trochee, anapaest, dactyl, spondee
+  - monometer…hexameter
+  - iambic pentameter
+  - blank verse, free verse, heroic couplet, terza rima, ottava rima, rhyme royal, Spenserian stanza, quatrain, sestet, octave, caesura, enjambment
+- Critical phrases & who said: negative capability (Keats), objective correlative & dissociation of sensibility (Eliot), willing suspension of disbelief (Coleridge), pathetic fallacy (Ruskin), sweetness and light (Arnold, from Swift), art for art's sake (Pater/Wilde), poetic diction
+- Movements: Humanism, Reformation, Neoclassicism, Romanticism, Pre-Raphaelitism, Aestheticism, Realism, Naturalism, Symbolism, Imagism, Modernism, Existentialism, Absurdism, Postmodernism, Postcolonialism, Feminism, Magic realism
+## Quotations, Characters, Pen Names & Firsts @ সপ্তাহ ২৪
+- Famous quotations with author & work: Shakespeare, Milton, Pope, Wordsworth, Keats, Shelley, Tennyson, Eliot, Frost, Bacon
+- Famous characters → work → author: Shylock, Satan, Gulliver, Robinson Crusoe, Pip, Heathcliff, Tess, Elizabeth Bennet, Becky Sharp, Mrs Malaprop, Big Brother, Kurtz
+- Pen names: George Eliot = Mary Ann Evans, Mark Twain = Samuel Clemens, George Orwell = Eric Arthur Blair, Lewis Carroll = Charles Dodgson, Boz = Dickens, Currer/Ellis/Acton Bell = Brontës, Elia = Charles Lamb, Saki = H. H. Munro, O. Henry = W. S. Porter
+- Fathers & firsts: father of English poetry (Chaucer), prose (Alfred), essay (Bacon), novel (Fielding), criticism (Dryden), history (Bede), tragedy (Marlowe/Sackville debate), first English dictionary (Johnson 1755), first Poet Laureate (Dryden)
+- Epithets: Bard of Avon, poet's poet, Morning Star of Reformation, Lake poets, Great Cham, Nightingale of India, Swan of Avon
+- Poets Laureate: Dryden, Wordsworth (1843), Tennyson (1850), Ted Hughes, Carol Ann Duffy (first woman), Simon Armitage
+- Books/titles taken from other works: For Whom the Bell Tolls (Donne), Brave New World (The Tempest), Far from the Madding Crowd (Gray), Things Fall Apart (Yeats)
+- Previous years' literature questions (all BCS) analysis
+
+# পর্ব ৪ · Written অংশ (BCS লিখিত ও ব্যাংক)
+## Translation @ সপ্তাহ ৯ থেকে প্রতিদিন, ২৭
+- Bangla → English: tense-wise sentences
+- Bangla → English: complex & compound sentences
+- Bangla → English: idiomatic sentences & proverbs
+- Bangla → English: newspaper-style paragraph (economy, politics, environment)
+- English → Bangla: paragraph translation
+- Daily practice log: 10 lines a day
+## Reading Comprehension @ সপ্তাহ ২০, ২৭
+- Main idea / title selection
+- Detail & inference questions
+- Vocabulary in context
+- Tone & author's purpose
+- Short answer writing in own words
+- Summary / précis of the passage
+## Free Writing @ সপ্তাহ ২৮
+- Essay structure
+  - introduction, 3–5 body paragraphs, conclusion
+  - quotes & data
+- Current essay topics: economy & LDC graduation, climate change, digital/smart governance, AI & jobs, education, women empowerment, Rohingya crisis, mega projects, youth unemployment, health
+- Formal letter & application: to the editor, to authorities, job application
+- Report writing: newspaper report & official report format
+- Email & memo
+- Paragraph writing
+- Dialogue & cover letter/CV basics
+## Grammar for Written @ সপ্তাহ ২৮
+- Fill in the gaps with clues / without clues
+- Cloze test
+- Changing sentences as directed
+- Rearranging sentences
+- Correction of errors in a passage
+- Use of connectors (however, moreover, therefore)
+
+# পর্ব ৫ · প্রশ্নব্যাংক, মডেল টেস্ট ও রিভিশন
+## বিগত প্রশ্ন সমাধান @ সপ্তাহ ২৫–২৬
+- বিসিএস প্রিলির সব বছরের Grammar প্রশ্ন টপিক ধরে সমাধান ও বিশ্লেষণ
+- বিসিএস প্রিলির সব বছরের Vocabulary প্রশ্ন
+- বিসিএস প্রিলির সব বছরের Literature প্রশ্ন
+- ব্যাংক নিয়োগের English প্রশ্ন (MCQ ও লিখিত)
+- পিএসসি নন-ক্যাডার, প্রাথমিক ও NTRCA-র English প্রশ্ন
+- প্রশ্নে আসা শব্দ ও লেখকের আলাদা তালিকা
+## লিখিত অনুশীলন @ সপ্তাহ ২৭–২৮
+- Bangla → English translation: ১০টি প্যারা লিখে মিলিয়ে দেখা
+- English → Bangla translation: ৫টি প্যারা
+- Reading comprehension: ১০টি প্যাসেজ সময় ধরে
+- Essay: ৫টি পূর্ণ রচনা লিখে নিজে মূল্যায়ন
+- Letter, application, report ও email: প্রতিটি অন্তত ২টি করে
+## মডেল টেস্ট @ সপ্তাহ ২৫–৩২
+- সপ্তাহ ২৫–২৮: সপ্তাহে ২টি পূর্ণ মডেল টেস্ট (মোট ৮টি)
+- সপ্তাহ ২৯–৩২: প্রতিদিন ১টি মডেল টেস্ট
+- প্রতিটি টেস্টের পর ভুলের নিয়ম Error notebook-এ লেখা
+- ৯০%+ স্কোর টানা ৫টি টেস্টে
+## চূড়ান্ত রিভিশন @ সপ্তাহ ২৯–৩২
+- Grammar পুরো রিভিশন + Error notebook
+- Vocabulary পুরো রিভিশন: synonyms, one-word, idioms, phrasal verbs
+- Literature পুরো রিভিশন: টাইমলাইন, উক্তি, চরিত্র, ছদ্মনাম
+- পরীক্ষার আগের সপ্তাহ: শুধু দুর্বল টপিক, হালকা রিভিশন, পর্যাপ্ত ঘুম

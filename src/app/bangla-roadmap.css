@@ -273,6 +273,18 @@
   color: var(--accent);
 }
 
+/* ---------- extra card sections (weekly plan, routine) ---------- */
+.bn-roadmap .extras {
+  margin-bottom: 26px;
+}
+.bn-roadmap .extras .xnote {
+  margin: 10px 0 0;
+  color: var(--muted);
+}
+.bn-roadmap .extras .plan div {
+  white-space: pre-line;
+}
+
 /* ---------- parts + modules ---------- */
 .bn-roadmap .part {
   margin: 34px 0 12px;

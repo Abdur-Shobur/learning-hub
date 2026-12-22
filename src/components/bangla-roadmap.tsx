@@ -17,8 +17,8 @@ import { cx } from "@/lib/cx";
 /* persistence (localStorage, shared across tabs, SSR-safe)            */
 /* ------------------------------------------------------------------ */
 
-/** Same key + shape as the standalone HTML, so old backup files restore here. */
-const KEY = "bn-govt-roadmap-v1";
+/** Default key = the standalone Bangla HTML's, so old backup files restore here. */
+const DEFAULT_KEY = "bn-govt-roadmap-v1";
 const SAVE_ERROR = "সেভ করা যায়নি — ব্রাউজারের স্টোরেজ বন্ধ থাকতে পারে";
 
 type Saved = {
@@ -32,46 +32,81 @@ type Saved = {
   t?: "dark" | "light";
 };
 
-let memory: string | null = null;
 let onSaveError: (() => void) | null = null;
-const listeners = new Set<() => void>();
 
-function readRaw(): string {
-  if (memory !== null) return memory;
-  try {
-    return window.localStorage.getItem(KEY) ?? "";
-  } catch {
-    return "";
-  }
-}
+type Store = {
+  read: () => string;
+  subscribe: (listener: () => void) => () => void;
+  /** Read → mutate → write. Returns false if the browser refused to persist. */
+  mutate: (fn: (state: Saved) => void) => boolean;
+  saveNote: (id: string, text: string) => void;
+};
 
-function writeRaw(raw: string): boolean {
-  let ok = true;
-  try {
-    window.localStorage.setItem(KEY, raw);
-    memory = null;
-  } catch {
-    // Private mode / quota: keep working in memory for this session.
-    memory = raw;
-    ok = false;
-  }
-  listeners.forEach((listener) => listener());
-  return ok;
-}
+const stores = new Map<string, Store>();
 
-function subscribe(listener: () => void) {
-  listeners.add(listener);
-  const onStorage = (event: StorageEvent) => {
-    if (event.key === KEY || event.key === null) {
-      memory = null;
-      listener();
+/** One localStorage-backed store per key (shared across tabs, SSR-safe). */
+function getStore(key: string): Store {
+  const existing = stores.get(key);
+  if (existing) return existing;
+
+  let memory: string | null = null;
+  const listeners = new Set<() => void>();
+
+  const read = () => {
+    if (memory !== null) return memory;
+    try {
+      return window.localStorage.getItem(key) ?? "";
+    } catch {
+      return "";
     }
   };
-  window.addEventListener("storage", onStorage);
-  return () => {
-    listeners.delete(listener);
-    window.removeEventListener("storage", onStorage);
+
+  const write = (raw: string) => {
+    let ok = true;
+    try {
+      window.localStorage.setItem(key, raw);
+      memory = null;
+    } catch {
+      // Private mode / quota: keep working in memory for this session.
+      memory = raw;
+      ok = false;
+    }
+    listeners.forEach((listener) => listener());
+    return ok;
   };
+
+  const subscribe = (listener: () => void) => {
+    listeners.add(listener);
+    const onStorage = (event: StorageEvent) => {
+      if (event.key === key || event.key === null) {
+        memory = null;
+        listener();
+      }
+    };
+    window.addEventListener("storage", onStorage);
+    return () => {
+      listeners.delete(listener);
+      window.removeEventListener("storage", onStorage);
+    };
+  };
+
+  const mutate = (fn: (state: Saved) => void) => {
+    const state = parseSaved(read());
+    fn(state);
+    return write(JSON.stringify(state));
+  };
+
+  const saveNote = (id: string, text: string) => {
+    const ok = mutate((state) => {
+      if (text) state.n[id] = text;
+      else delete state.n[id];
+    });
+    if (!ok) onSaveError?.();
+  };
+
+  const store = { read, subscribe, mutate, saveNote };
+  stores.set(key, store);
+  return store;
 }
 
 const getServerSnapshot = () => "";
@@ -98,21 +133,6 @@ function parseSaved(raw: string): Saved {
     /* corrupted storage → start fresh */
   }
   return out;
-}
-
-/** Read → mutate → write. Returns false if the browser refused to persist. */
-function mutate(fn: (state: Saved) => void): boolean {
-  const state = parseSaved(readRaw());
-  fn(state);
-  return writeRaw(JSON.stringify(state));
-}
-
-function saveNote(id: string, text: string) {
-  const ok = mutate((state) => {
-    if (text) state.n[id] = text;
-    else delete state.n[id];
-  });
-  if (!ok) onSaveError?.();
 }
 
 const noopSubscribe = () => () => {};
@@ -302,7 +322,7 @@ function TreeNode({
   );
 }
 
-function Notes({ id, initial }: { id: string; initial: string }) {
+function Notes({ id, initial, onSave }: { id: string; initial: string; onSave: (id: string, text: string) => void }) {
   const [text, setText] = useState(initial);
   const timer = useRef<number | undefined>(undefined);
   const pending = useRef<string | null>(null);
@@ -312,8 +332,8 @@ function Notes({ id, initial }: { id: string; initial: string }) {
     if (pending.current === null) return;
     const value = pending.current;
     pending.current = null;
-    saveNote(id, value);
-  }, [id]);
+    onSave(id, value);
+  }, [id, onSave]);
 
   useEffect(() => {
     window.addEventListener("pagehide", flush);
@@ -349,9 +369,23 @@ function Notes({ id, initial }: { id: string; initial: string }) {
 /* main view                                                           */
 /* ------------------------------------------------------------------ */
 
-export function BanglaRoadmap({ course, fontClass }: { course: BanglaCourse; fontClass: string }) {
+export function BanglaRoadmap({
+  course,
+  fontClass,
+  storageKey = DEFAULT_KEY,
+  exportName = "bangla-roadmap-progress",
+}: {
+  course: BanglaCourse;
+  fontClass: string;
+  /** localStorage key; each roadmap keeps its own progress. */
+  storageKey?: string;
+  /** Backup file name prefix. */
+  exportName?: string;
+}) {
   const { parts } = course;
-  const raw = useSyncExternalStore(subscribe, readRaw, getServerSnapshot);
+  const store = getStore(storageKey);
+  const { read: readRaw, mutate } = store;
+  const raw = useSyncExternalStore(store.subscribe, readRaw, getServerSnapshot);
   const hydrated = useSyncExternalStore(noopSubscribe, () => true, () => false);
   const state = useMemo(() => parseSaved(raw), [raw]);
   const dark = state.t === "dark";
@@ -377,7 +411,7 @@ export function BanglaRoadmap({ course, fontClass }: { course: BanglaCourse; fon
     (fn: (state: Saved) => void) => {
       if (!mutate(fn)) showToast(SAVE_ERROR);
     },
-    [showToast],
+    [showToast, mutate],
   );
 
   useEffect(() => {
@@ -403,7 +437,7 @@ export function BanglaRoadmap({ course, fontClass }: { course: BanglaCourse; fon
     if (!id || !allMods.some((mod) => mod.id === id)) return;
     if (!parseSaved(readRaw()).o[id]) mutate((s) => void (s.o[id] = 1));
     window.requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView());
-  }, [hydrated, allMods]);
+  }, [hydrated, allMods, readRaw, mutate]);
 
   /* ---------- derived ---------- */
 
@@ -431,7 +465,7 @@ export function BanglaRoadmap({ course, fontClass }: { course: BanglaCourse; fon
       const ids = allMods.filter((mod) => result.shown.has(mod.id) && !current.o[mod.id]).map((mod) => mod.id);
       if (ids.length) commit((s) => ids.forEach((id) => void (s.o[id] = 1)));
     },
-    [parts, allMods, commit],
+    [parts, allMods, commit, readRaw],
   );
 
   const onSearch = (event: ChangeEvent<HTMLInputElement>) => {
@@ -459,7 +493,7 @@ export function BanglaRoadmap({ course, fontClass }: { course: BanglaCourse; fon
         else delete s.o[id];
       });
     },
-    [commit],
+    [commit, readRaw],
   );
 
   const setAllOpen = (open: boolean) =>
@@ -481,7 +515,7 @@ export function BanglaRoadmap({ course, fontClass }: { course: BanglaCourse; fon
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
-    link.download = `bangla-roadmap-progress-${new Date().toISOString().slice(0, 10)}.json`;
+    link.download = `${exportName}-${new Date().toISOString().slice(0, 10)}.json`;
     document.body.appendChild(link);
     link.click();
     link.remove();
@@ -645,6 +679,32 @@ export function BanglaRoadmap({ course, fontClass }: { course: BanglaCourse; fon
             </div>
           </section>
 
+          {!vis && course.extras?.length ? (
+            <section className="extras">
+              {course.extras.map((extra) => (
+                <details key={extra.title} className="mod">
+                  <summary>
+                    <span className="chev" aria-hidden="true">
+                      ▶
+                    </span>
+                    <span className="mt">{extra.title}</span>
+                  </summary>
+                  <div className="mbody">
+                    {extra.note ? <p className="xnote">{extra.note}</p> : null}
+                    <div className="plan">
+                      {extra.cards.map((card) => (
+                        <div key={card.title}>
+                          <b>{card.title}</b>
+                          {card.text}
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </details>
+              ))}
+            </section>
+          ) : null}
+
           {vis && !vis.anyShown ? (
             <p className="empty">
               {activeQuery ? `“${query.trim()}” — কোনো টপিক পাওয়া যায়নি।` : "সব টপিক সম্পন্ন — বাকি নেই! 🎉"}
@@ -708,7 +768,7 @@ export function BanglaRoadmap({ course, fontClass }: { course: BanglaCourse; fon
                               <TreeNode key={item.id} node={item} stats={stats} vis={vis} onToggle={toggleNode} />
                             ))}
                           </ul>
-                          <Notes key={`${hydrated}-${epoch}`} id={mod.id} initial={state.n[mod.id] ?? ""} />
+                          <Notes key={`${hydrated}-${epoch}`} id={mod.id} initial={state.n[mod.id] ?? ""} onSave={store.saveNote} />
                         </div>
                       </details>
                     );

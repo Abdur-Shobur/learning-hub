@@ -28,6 +28,8 @@ export type BanglaCourse = {
   plan: { title: string; text: string }[];
   footer: string;
   searchPlaceholder: string;
+  /** Optional extra card sections (weekly plan, routine…) shown after the intro. */
+  extras?: { title: string; note?: string; cards: { title: string; text: string }[] }[];
   parts: RoadmapPart[];
 };
 
